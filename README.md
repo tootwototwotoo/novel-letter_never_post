@@ -9,7 +9,7 @@
 一年后，他成了她的顶头上司，像什么都没发生过。她把那本旧诗集翻了一遍又一遍，忽然发现——书页边角的数字，好像一直在等一个人来解开。
 
 - 全文共 40 章
-- 在线阅读：[https://tootwototwotoo.github.io/weijichu-de-xin/](https://tootwototwotoo.github.io/weijichu-de-xin/)
+- 在线阅读：[https://tootwototwotoo.github.io/novel-letter_never_post/](https://tootwototwotoo.github.io/novel-letter_never_post/)
 
 ## 本地运行
 
